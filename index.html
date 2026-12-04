@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BU-COSC 107 – Final Group Assignment</title>
+</head>
+<body>
+
+  <!-- ============ SEMANTIC TAGS: header, nav, main, section, article, aside, footer ============ -->
+  <header id="top">
+    <h1>BU-COSC 107 – Final Group Assignment</h1>
+    <p>Hello and welcome! We are Group 3 of Cybersecurity Group B, and this page brings together what we have learned in BU-COSC 107: audio and video, internal links, tables, forms, semantic tags and HTML entities.</p>
+
+    <p>Use the menu below to jump to any section, and look out for the link at the end of each one that returns you to the top. Our full member list is in the first table.</p>
+
+    <p>The members table lists the names, matric numbers and departments of everyone in our group.</p>
+
+    <nav>
+      <!-- ============ INTERNAL LINKING ============ -->
+      <a href="#members">Group Members</a> |
+      <a href="#media">Audio &amp; Video</a> |
+      <a href="#linking">Internal Linking</a> |
+      <a href="#forms">Forms</a> |
+      <a href="#semantic">Semantic Tags</a> |
+      <a href="#entities">Entities</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ TABLES ============ -->
+    <section id="members">
+      <h2>Group 3 Members</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>List of Group 3 Members</caption>
+        <thead>
+          <tr>
+            <th>S/N</th>
+            <th>Name</th>
+            <th>Matric Number</th>
+            <th>Department</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Shonowo Emmanuel Oluwademilade</td>
+            <td>26/2313</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Nwauwa Emmanuella Chikamso</td>
+            <td>26/2180</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Nwede David Udoka</td>
+            <td>26/1180</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Komolafe Michael Abiola</td>
+            <td>26/0121</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Onipede Ednah Ibifuro</td>
+            <td>26/2672</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Osemudiamen Desmond</td>
+            <td>26/0878</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Oresotu Jemima Olubukola</td>
+            <td>26/2358</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Okoli Duke Chiemerie</td>
+            <td>26/3009</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Udochukwu Precious Chimeremma</td>
+            <td>26/0728</td>
+            <td>Cyber Security</td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>Oduntan Oluwatunmise Demilade</td>
+            <td>26/1410</td>
+            <td>Cyber Security</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Tables use <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code> and <code>&lt;td&gt;</code>, with <code>&lt;thead&gt;</code> and <code>&lt;tbody&gt;</code> to group rows.</p>
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <!-- ============ AUDIO & VIDEO ============ -->
+    <section id="media">
+      <h2>Audio &amp; Video Elements</h2>
+
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="youraudio.mp3" type="audio/mpeg">
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+
+      <h3>Video</h3>
+      <video width="480" controls>
+        <source src="video.mp4" type="video/mp4">
+        <source src="https://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+
+      <p>The <code>controls</code> attribute shows play/pause and volume. Multiple <code>&lt;source&gt;</code> tags give the browser fallback formats.</p>
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <!-- ============ INTERNAL LINKING ============ -->
+    <section id="linking">
+      <h2>Internal Linking</h2>
+      <p>Internal links jump to another part of the same page using an element's <code>id</code>.</p>
+      <ul>
+        <li><a href="#members">Go to Group Members</a></li>
+        <li><a href="#forms">Go to Forms</a></li>
+        <li><a href="#entities">Go to Entities</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </section>
+
+    <!-- ============ FORMS ============ -->
+    <section id="forms">
+      <h2>Forms</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Student Registration</legend>
+
+          <label for="fullname">Full Name:
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+          </label><br><br>
+
+          <label for="matric">Matric Number:
+            <input type="text" id="matric" name="matric" required>
+          </label><br><br>
+
+          <label for="email">Email:
+            <input type="email" id="email" name="email">
+          </label><br><br>
+
+          <label for="password">Password:
+            <input type="password" id="password" name="password">
+          </label><br><br>
+
+          <label for="age">Age:
+            <input type="number" id="age" name="age" min="15" max="60">
+          </label><br><br>
+
+          <label for="dob">Date of Birth:
+            <input type="date" id="dob" name="dob">
+          </label><br><br>
+
+          <p>Gender:
+            <input type="radio" id="male" name="gender" value="male"> <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female"> <label for="female">Female</label>
+          </p>
+
+          <p>Interests:
+            <input type="checkbox" id="html" name="interest" value="html"> <label for="html">HTML</label>
+            <input type="checkbox" id="css" name="interest" value="css"> <label for="css">CSS</label>
+            <input type="checkbox" id="js" name="interest" value="js"> <label for="js">JavaScript</label>
+          </p>
+
+          <!-- Dropdown list -->
+          <label for="department">Department:
+            <select id="department" name="department">
+              <option value="">-- Select Department --</option>
+              <option value="cybersecurity">Cyber Security</option>
+              <option value="computer-science">Computer Science</option>
+              <option value="software-engineering">Software Engineering</option>
+              <option value="information-technology">Information Technology</option>
+            </select>
+          </label><br><br>
+
+          <label for="comments">Comments:
+            <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+          </label><br><br>
+
+          <label for="photo">Upload File:
+            <input type="file" id="photo" name="photo">
+          </label><br><br>
+
+          <p>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+          </p>
+        </fieldset>
+      </form>
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <!-- ============ SEMANTIC TAGS ============ -->
+    <section id="semantic">
+      <h2>HTML Semantic Tags</h2>
+      <p>Semantic tags describe the meaning of the content, which helps browsers, search engines and screen readers.</p>
+      <article>
+        <h3>&lt;article&gt;</h3>
+        <p>Self-contained content, such as a blog post or news story.</p>
+      </article>
+      <aside>
+        <h3>&lt;aside&gt;</h3>
+        <p>Side content related to the main content, like a sidebar or tip.</p>
+      </aside>
+      <figure>
+        <figcaption>&lt;figure&gt; and &lt;figcaption&gt; wrap and caption media such as images or diagrams.</figcaption>
+      </figure>
+      <ul>
+        <li><code>&lt;header&gt;</code> – introductory content or navigation</li>
+        <li><code>&lt;nav&gt;</code> – navigation links</li>
+        <li><code>&lt;main&gt;</code> – the main content of the page</li>
+        <li><code>&lt;section&gt;</code> – a thematic grouping of content</li>
+        <li><code>&lt;footer&gt;</code> – footer information</li>
+      </ul>
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <!-- ============ ENTITIES ============ -->
+    <section id="entities">
+      <h2>HTML Entities</h2>
+      <p>Entities display reserved or special characters in HTML.</p>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr><th>Character</th><th>Entity</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>&lt;</td><td><code>&amp;lt;</code></td><td>Less than</td></tr>
+          <tr><td>&gt;</td><td><code>&amp;gt;</code></td><td>Greater than</td></tr>
+          <tr><td>&amp;</td><td><code>&amp;amp;</code></td><td>Ampersand</td></tr>
+          <tr><td>&quot;</td><td><code>&amp;quot;</code></td><td>Double quote</td></tr>
+          <tr><td>&copy;</td><td><code>&amp;copy;</code></td><td>Copyright</td></tr>
+          <tr><td>&reg;</td><td><code>&amp;reg;</code></td><td>Registered trademark</td></tr>
+          <tr><td>&trade;</td><td><code>&amp;trade;</code></td><td>Trademark</td></tr>
+          <tr><td>&euro;</td><td><code>&amp;euro;</code></td><td>Euro sign</td></tr>
+          <tr><td>&pound;</td><td><code>&amp;pound;</code></td><td>Pound sign</td></tr>
+          <tr><td>&nbsp;&nbsp;&nbsp;</td><td><code>&amp;nbsp;</code></td><td>Non-breaking space</td></tr>
+        </tbody>
+      </table>
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BU-COSC 107 Group Assignment. All rights reserved.</p>
+    <p><a href="#top">Back to top &uarr;</a></p>
+  </footer>
+
+</body>
+</html>
